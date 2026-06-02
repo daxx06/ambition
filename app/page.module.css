@@ -313,18 +313,58 @@
 }
 
 @media (max-width: 1024px) {
-  .title { font-size: 4rem; }
+  .title { font-size: clamp(3rem, 8vw, 4.5rem); }
   .bentoGrid { grid-template-columns: 1fr; }
   .bentoLarge { grid-column: span 1; }
   .floatingCard1, .floatingCard2 { display: none; }
-  .mainImage { left: 0; width: 100%; }
+  .mainImage { left: 0; width: 100%; position: relative; height: auto; aspect-ratio: 16/9; }
+  .heroVisuals { height: auto; }
 }
 
 @media (max-width: 768px) {
-  .header { padding: var(--spacing-4); }
+  .header { 
+    padding: var(--spacing-3) var(--spacing-4); 
+  }
   .nav { display: none; }
-  .hero { padding: calc(var(--spacing-16) + 70px) var(--spacing-4) var(--spacing-16); }
-  .title { font-size: 3rem; }
-  .heroVisuals { height: 300px; }
-  .features, .testimonials, .contact { padding: var(--spacing-16) var(--spacing-4); }
+  .logo { font-size: 1.25rem; }
+  .btnPrimary {
+    padding: var(--spacing-2) var(--spacing-4);
+    font-size: 0.9rem;
+  }
+  .hero { 
+    padding: calc(var(--spacing-12) + 60px) var(--spacing-4) var(--spacing-12); 
+  }
+  .subtitle { 
+    font-size: 1.15rem; 
+    margin-bottom: var(--spacing-6); 
+  }
+  .actionGroup { 
+    flex-direction: column; 
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .btnSecondary {
+    padding: var(--spacing-2) var(--spacing-4);
+    font-size: 0.9rem;
+  }
+  .features, .testimonials, .contact { 
+    padding: var(--spacing-12) var(--spacing-4); 
+  }
+  .sectionTitle {
+    font-size: 2.25rem;
+    margin-bottom: var(--spacing-8);
+  }
+  .bentoTitle {
+    font-size: 1.5rem;
+  }
+  .bentoCard {
+    padding: var(--spacing-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .title { font-size: 2.5rem; }
+  .sectionTitle { font-size: 2rem; }
+  .contactGlass { padding: var(--spacing-6); }
 }
